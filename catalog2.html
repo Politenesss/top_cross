@@ -1,0 +1,250 @@
+<head>
+    <link rel="stylesheet" href="css/catalog.css">
+</head>
+
+<main class="catalog-main">
+        <div class="container">
+            <!-- Заголовок страницы -->
+            <div class="page-header">
+                <h1>Каталог кроссовок</h1>
+                <p>Найдите идеальную пару кроссовок для любого случая</p>
+            </div>
+
+            <!-- Фильтры и поиск -->
+            <div class="catalog-filters">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Поиск по названию...">
+                    <button type="button" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">Все</button>
+                    <button class="filter-btn" data-category="sport">Спортивные</button>
+                    <button class="filter-btn" data-category="casual">Повседневные</button>
+                    <button class="filter-btn" data-category="fashion">Модные</button>
+                    <button class="filter-btn" data-category="outdoor">Туристические</button>
+                </div>
+                
+                <div class="sort-options">
+                    <select id="sortSelect">
+                        <option value="name">По названию</option>
+                        <option value="price-low">По цене (дешевле)</option>
+                        <option value="price-high">По цене (дороже)</option>
+                        <option value="popular">По популярности</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Результаты поиска -->
+            <div class="catalog-results">
+                <div class="results-info">
+                    <span id="resultsCount">Найдено товаров: 13</span>
+                </div>
+                
+                <div class="products-grid" id="productsGrid">
+            <div class="product-card" data-id="5">
+            <div class="product-image">
+                    <img src="images/Adidas Stan Smith.webp" alt="Adidas Stan Smith" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Adidas Stan Smith</h3>
+                    <p class="product-brand">Adidas</p>
+                    <p class="product-price">8&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="5">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="5" data-product-name="Adidas Stan Smith" data-product-price="8990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="2">
+            <div class="product-image">
+                    <img src="images/Adidas Ultraboost 22.webp" alt="Adidas Ultraboost 22" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Adidas Ultraboost 22</h3>
+                    <p class="product-brand">Adidas</p>
+                    <p class="product-price">15&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="2">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="2" data-product-name="Adidas Ultraboost 22" data-product-price="15990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="7">
+            <div class="product-image">
+                    <img src="images/Asics Gel-Kayano 28.webp" alt="Asics Gel-Kayano 28" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Asics Gel-Kayano 28</h3>
+                    <p class="product-brand">Asics</p>
+                    <p class="product-price">16&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="7">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="7" data-product-name="Asics Gel-Kayano 28" data-product-price="16990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="8">
+            <div class="product-image">
+                    <img src="images/Converse Chuck Taylor.jpeg" alt="Converse Chuck Taylor" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Converse Chuck Taylor</h3>
+                    <p class="product-brand">Converse</p>
+                    <p class="product-price">6&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="8">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="8" data-product-name="Converse Chuck Taylor" data-product-price="6990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="10">
+            <div class="product-image">
+                    <img src="images/Merrell Moab 2.webp" alt="Merrell Moab 2" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Merrell Moab 2</h3>
+                    <p class="product-brand">Merrell</p>
+                    <p class="product-price">12&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="10">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="10" data-product-name="Merrell Moab 2" data-product-price="12990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="12">
+            <div class="product-image">
+                    <img src="images/New Balance 574.webp" alt="New Balance 574" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>New Balance 574</h3>
+                    <p class="product-brand">New Balance</p>
+                    <p class="product-price">11&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="12">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="12" data-product-name="New Balance 574" data-product-price="11990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="4">
+            <div class="product-image">
+                    <img src="images/Nike Air Jordan 1.jpg" alt="Nike Air Jordan 1" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Nike Air Jordan 1</h3>
+                    <p class="product-brand">Nike</p>
+                    <p class="product-price">18&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="4">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="4" data-product-name="Nike Air Jordan 1" data-product-price="18990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="1">
+            <div class="product-image">
+                    <img src="images/Nike Air Max 270.webp" alt="Nike Air Max 270" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Nike Air Max 270</h3>
+                    <p class="product-brand">Nike</p>
+                    <p class="product-price">12&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="1">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="1" data-product-name="Nike Air Max 270" data-product-price="12990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="3">
+            <div class="product-image">
+                    <img src="images/Puma RS-X 3 1.webp" alt="Puma RS-X 3" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Puma RS-X 3</h3>
+                    <p class="product-brand">Puma</p>
+                    <p class="product-price">9&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="3">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="3" data-product-name="Puma RS-X 3" data-product-price="9990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="6">
+            <div class="product-image">
+                    <img src="images/Salomon Speedcross 5.webp" alt="Salomon Speedcross 5" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Salomon Speedcross 5</h3>
+                    <p class="product-brand">Salomon</p>
+                    <p class="product-price">14&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="6">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="6" data-product-name="Salomon Speedcross 5" data-product-price="14990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="15">
+            <div class="product-image">
+                    <img src="images/optimize-3--68e3a4e5bff13.webp" alt="termit origuly 13" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>termit origuly 13</h3>
+                    <p class="product-brand">termit</p>
+                    <p class="product-price">6&nbsp;890&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="15">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="15" data-product-name="termit origuly 13" data-product-price="6890.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="11">
+            <div class="product-image">
+                    <img src="images/Under Armour HOVR.webp" alt="Under Armour HOVR" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Under Armour HOVR</h3>
+                    <p class="product-brand">Under Armour</p>
+                    <p class="product-price">13&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="11">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="11" data-product-name="Under Armour HOVR" data-product-price="13990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        
+            <div class="product-card" data-id="9">
+            <div class="product-image">
+                    <img src="images/Vans Old Skool.jpg" alt="Vans Old Skool" onerror="this.onerror=null;this.src='images/product1.jpg'">
+            </div>
+            <div class="product-info">
+                    <h3>Vans Old Skool</h3>
+                    <p class="product-brand">Vans</p>
+                    <p class="product-price">7&nbsp;990&nbsp;₽</p>
+                    <div class="product-actions" style="display:flex; gap:8px; justify-content:center;">
+                        <button class="btn-details" data-product-id="9">Подробнее</button>
+                        <button class="btn-add-to-cart" data-product-id="9" data-product-name="Vans Old Skool" data-product-price="7990.00">В корзину</button>
+                    </div>
+            </div>
+        </div>
+        </div>
+                
+                <div class="no-results" id="noResults" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <h3>Товары не найдены</h3>
+                    <p>Попробуйте изменить параметры поиска</p>
+                </div>
+            </div>
+        </div>
+    </main>
