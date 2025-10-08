@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — ТопКросс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><a href="index.html"><h1>ТопКросс</h1></a></div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Главная</a></li>
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 32px 0; max-width: 1100px;">
+        <h2 style="margin-bottom: 16px;">Корзина</h2>
+        <div id="cartContainer" class="card" style="padding:20px;"></div>
+        <div class="card" style="padding:20px; margin-top:16px;">
+            <h3>Доставка</h3>
+            <textarea id="shippingAddress" rows="3" placeholder="Адрес доставки" style="width:100%; padding:10px; border:2px solid #e5e7eb; border-radius:10px;"></textarea>
+            <textarea id="orderNotes" rows="3" placeholder="Комментарий к заказу (необязательно)" style="width:100%; padding:10px; border:2px solid #e5e7eb; border-radius:10px; margin-top:10px;"></textarea>
+            <div style="display:flex; justify-content:flex-end; margin-top:16px;">
+                <button id="checkoutBtn" class="btn-primary">Оформить заказ</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
+
+
+

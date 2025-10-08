@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Войти — ТопКросс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/api.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html, body { height: 100%; }
+        body { display: flex; flex-direction: column; }
+        main { flex: 1; }
+        .auth-shell { max-width: 620px; margin: 40px auto; background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); overflow: hidden; }
+        .auth-header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 18px 22px; color: #fff; }
+        .tabs-bar { display: flex; gap: 0; background: #f3f4f6; border-bottom: 1px solid #e5e7eb; }
+        .tab-btn { flex: 1; padding: 14px 18px; background: transparent; border: 0; font-weight: 700; color: #6b7280; cursor: pointer; position: relative; transition: color .2s ease; }
+        .tab-btn.active { background: #f8fafc; color: #374151; }
+        .tab-btn:not(.active) { color: #5b6eea; }
+        .tab-btn.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: linear-gradient(90deg, #667eea, #764ba2); }
+        .tab-pane { padding: 22px; display: none; }
+        .tab-pane.active { display: block; }
+        .auth-form .form-group { margin-bottom: 14px; }
+        .auth-form input { width: 100%; padding: 12px 14px; border: 2px solid #e5e7eb; border-radius: 10px; background: #f8fafc; transition: .2s; }
+        .auth-form input:focus { border-color: #667eea; outline: none; background: #fff; box-shadow: 0 0 0 3px rgba(102,126,234,.12); }
+        .btn-wide { width: 100%; padding: 12px 14px; border-radius: 10px; border: 0; cursor: pointer; font-weight: 700; }
+        .btn-primary { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; }
+        .btn-secondary { background: #eef2ff; color: #374151; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><a href="index.html"><h1>ТопКросс</h1></a></div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Главная</a></li>
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                        <li><a href="about.html#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="user-actions">
+                    <a href="login.html" class="btn-login">
+                        <i class="fas fa-user"></i>
+                        <span>Войти</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="auth-shell">
+            <div class="auth-header"><strong>Личный кабинет</strong></div>
+            <div class="tabs-bar">
+                <button id="tabLogin" class="tab-btn active">Вход</button>
+                <button id="tabRegister" class="tab-btn">Регистрация</button>
+            </div>
+            <div id="paneLogin" class="tab-pane active">
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" name="password" placeholder="Пароль" required>
+                    </div>
+                    <button type="submit" class="btn-wide btn-primary">Войти</button>
+                </form>
+            </div>
+            <div id="paneRegister" class="tab-pane">
+                <form id="registerForm" class="auth-form">
+                    <div class="form-group">
+                        <input type="text" name="first_name" placeholder="Имя">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="last_name" placeholder="Фамилия">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" name="password" placeholder="Пароль (мин. 6 символов)" required>
+                    </div>
+                    <button type="submit" class="btn-wide btn-secondary">Зарегистрироваться</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ТопКросс</h3>
+                    <p>Ваш надежный партнер в мире качественной обуви</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Каталог</h4>
+                    <ul>
+                        <li><a href="#">Спортивные кроссовки</a></li>
+                        <li><a href="#">Повседневные кроссовки</a></li>
+                        <li><a href="#">Модные кроссовки</a></li>
+                        <li><a href="#">Туристические кроссовки</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> 8-800-555-0123</p>
+                    <p><i class="fas fa-envelope"></i> info@topcross.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, 123</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ТопКросс. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const tabLogin = document.getElementById('tabLogin');
+        const tabRegister = document.getElementById('tabRegister');
+        const paneLogin = document.getElementById('paneLogin');
+        const paneRegister = document.getElementById('paneRegister');
+
+        function activate(tab) {
+            const isLogin = tab === 'login';
+            paneLogin.classList.toggle('active', isLogin);
+            paneRegister.classList.toggle('active', !isLogin);
+            tabLogin.classList.toggle('active', isLogin);
+            tabRegister.classList.toggle('active', !isLogin);
+        }
+
+        tabLogin.addEventListener('click', () => activate('login'));
+        tabRegister.addEventListener('click', () => activate('register'));
+
+        const loginForm = document.getElementById('loginForm');
+        const registerForm = document.getElementById('registerForm');
+
+        loginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(loginForm);
+            try {
+                const res = await AuthAPI.login(formData.get('email'), formData.get('password'));
+                if (res.success) {
+                    window.location.href = 'profile.html';
+                }
+            } catch (err) { alert(err.message || 'Ошибка входа'); }
+        });
+
+        registerForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(registerForm);
+            const payload = Object.fromEntries(formData.entries());
+            try {
+                const res = await AuthAPI.register(payload);
+                if (res.success) {
+                    window.location.href = 'profile.html';
+                }
+            } catch (err) { alert(err.message || 'Ошибка регистрации'); }
+        });
+    });
+    </script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+

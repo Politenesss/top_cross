@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель — ТопКросс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><a href="index.html"><h1>ТопКросс</h1></a></div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Главная</a></li>
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 32px 0; max-width: 1100px;">
+        <h2 style="margin-bottom: 16px;">Админ-панель</h2>
+        <div style="display:flex; gap:10px; margin-bottom:16px;">
+            <button class="btn-secondary" id="tabProducts">Товары</button>
+            <button class="btn-secondary" id="tabOrders">Заказы</button>
+            <button class="btn-secondary" id="tabBrands">Бренды</button>
+        </div>
+
+        <section id="sectionProducts" class="card" style="padding:20px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                <h3>Товары</h3>
+                <button class="btn-primary" id="btnNewProduct">Добавить товар</button>
+            </div>
+            <div id="productsList"></div>
+        </section>
+
+        <section id="sectionOrders" class="card" style="padding:20px; display:none;">
+            <h3>Заказы</h3>
+            <div id="ordersList" style="margin-top:12px;"></div>
+        </section>
+
+        <section id="sectionBrands" class="card" style="padding:20px; display:none;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                <h3>Бренды</h3>
+                <button class="btn-primary" id="btnNewBrand">Добавить бренд</button>
+            </div>
+            <div id="brandsList"></div>
+        </section>
+    </main>
+
+    <div id="modal" style="position:fixed; inset:0; background:rgba(0,0,0,.5); display:none; align-items:center; justify-content:center; z-index:10000;">
+        <div class="card" style="background:#fff; padding:20px; border-radius:12px; width:100%; max-width:640px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h3 id="modalTitle">Новый товар</h3>
+                <button id="modalClose" class="btn-secondary">Закрыть</button>
+            </div>
+            <div id="modalBody" style="margin-top:12px;"></div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
+
+

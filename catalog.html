@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - ТопКросс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/catalog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Логотип -->
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>ТопКросс</h1>
+                    </a>
+                </div>
+                
+                <!-- Навигация -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Главная</a></li>
+                        <li><a href="catalog.html" class="nav-link active">Каталог</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                        <li><a href="about.html#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Кнопка входа в личный кабинет -->
+                <div class="user-actions">
+                    <a href="login.html" class="btn-login">
+                        <i class="fas fa-user"></i>
+                        <span>Войти</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="catalog-main">
+        <div class="container">
+            <!-- Заголовок страницы -->
+            <div class="page-header">
+                <h1>Каталог кроссовок</h1>
+                <p>Найдите идеальную пару кроссовок для любого случая</p>
+            </div>
+
+            <!-- Фильтры и поиск -->
+            <div class="catalog-filters">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Поиск по названию...">
+                    <button type="button" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">Все</button>
+                    <button class="filter-btn" data-category="sport">Спортивные</button>
+                    <button class="filter-btn" data-category="casual">Повседневные</button>
+                    <button class="filter-btn" data-category="fashion">Модные</button>
+                    <button class="filter-btn" data-category="outdoor">Туристические</button>
+                </div>
+                
+                <div class="sort-options">
+                    <select id="sortSelect">
+                        <option value="name">По названию</option>
+                        <option value="price-low">По цене (дешевле)</option>
+                        <option value="price-high">По цене (дороже)</option>
+                        <option value="popular">По популярности</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Результаты поиска -->
+            <div class="catalog-results">
+                <div class="results-info">
+                    <span id="resultsCount">Найдено товаров: 0</span>
+                </div>
+                
+                <div class="products-grid" id="productsGrid">
+                    <!-- Товары будут загружены через JavaScript -->
+                </div>
+                
+                <div class="no-results" id="noResults" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <h3>Товары не найдены</h3>
+                    <p>Попробуйте изменить параметры поиска</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ТопКросс</h3>
+                    <p>Ваш надежный партнер в мире качественной обуви</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Каталог</h4>
+                    <ul>
+                        <li><a href="#">Спортивные кроссовки</a></li>
+                        <li><a href="#">Повседневные кроссовки</a></li>
+                        <li><a href="#">Модные кроссовки</a></li>
+                        <li><a href="#">Туристические кроссовки</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> 8-800-555-0123</p>
+                    <p><i class="fas fa-envelope"></i> info@topcross.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, 123</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ТопКросс. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

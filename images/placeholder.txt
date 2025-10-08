@@ -1,0 +1,42 @@
+Для полноценной работы сайта необходимо добавить следующие изображения:
+
+Баннеры слайдера:
+- banner1.jpg - изображение для первого слайда (новая коллекция)
+- banner2.jpg - изображение для второго слайда (скидки)
+- banner3.jpg - изображение для третьего слайда (бесплатная доставка)
+
+Категории:
+- category-sport.jpg - спортивные кроссовки
+- category-casual.jpg - повседневные кроссовки
+- category-fashion.jpg - модные кроссовки
+- category-outdoor.jpg - туристические кроссовки
+
+Товары:
+- product1.jpg - Nike Air Max 270
+- product2.jpg - Adidas Ultraboost 22
+- product3.jpg - Puma RS-X 3
+- product4.jpg - New Balance 574
+- product5.jpg - Nike Air Jordan 1
+- product6.jpg - Adidas Stan Smith
+- product7.jpg - Salomon Speedcross 5
+- product8.jpg - Asics Gel-Kayano 28
+- product9.jpg - Converse Chuck Taylor
+- product10.jpg - Vans Old Skool
+- product11.jpg - Merrell Moab 2
+- product12.jpg - Under Armour HOVR
+
+Страница "О нас":
+- about-store.jpg - изображение магазина
+- team1.jpg - Александр Петров (Генеральный директор)
+- team2.jpg - Елена Смирнова (Директор по продажам)
+- team3.jpg - Дмитрий Козлов (Технический директор)
+- team4.jpg - Анна Иванова (Менеджер по закупкам)
+
+Рекомендуемые размеры:
+- Баннеры: 1200x500px
+- Категории: 400x300px
+- Товары: 400x400px
+- Команда: 300x400px
+- О компании: 600x400px
+
+Все изображения должны быть в формате JPG или PNG. 
